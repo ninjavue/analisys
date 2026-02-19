@@ -1,0 +1,11 @@
+export { default as Dashboard } from './dashboard';
+export { default as Login } from './login';
+export { default as Adware } from './adware';
+export { default as Ai } from './ai';
+export { default as Analiysis } from './analiysis';
+export { default as Dynamic } from './dynamic';
+export { default as Log } from './log';
+export { default as Prevention } from './prevention';
+export { default as Ransomware } from './ransonware';
+export { default as Report } from './report';
+export { default as Threat } from './threat';
